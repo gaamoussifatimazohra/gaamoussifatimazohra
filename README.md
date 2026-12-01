@@ -3,28 +3,30 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=760&lines=SOC+%C2%B7+SIEM+%C2%B7+Cloud+Security+%C2%B7+AI+Security+%C2%B7+GRC;Detect.+Prevent.+Prove+it.;Cybersecurity+from+network+to+cloud" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=2F81F7&center=true&vCenter=true&width=720&lines=SOC+%C2%B7+SIEM+%C2%B7+Cloud+Security+%C2%B7+AI+Security;Detect.+Prevent.+Prove+it.;Defensive+security+from+network+to+cloud" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Cybersecurity-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Defensive_Security-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/SOC_%2F_SIEM-2F81F7?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Cloud_Security-0078D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/GRC-0078D4?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI_Security-7C3AED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/GRC-059669?style=for-the-badge" />
 </p>
 
 <img src="https://img.shields.io/badge/-ABOUT-2F81F7?style=for-the-badge" />
 
-Cybersecurity engineering student (networks & telecommunications).
+Cybersecurity engineering student (networks & telecommunications), specialized in **defensive security**.
 I design detection and response pipelines, and I secure infrastructures from the network layer to the cloud,
-with a growing focus on AI applied to security operations and on risk and governance.
+with a growing focus on AI applied to security operations.
 
 ```js
 const engineer = {
-  focus: ["SOC & detection", "Cloud security", "AI security", "GRC", "Incident response"],
+  name: "[Fatimazohra Gaamoussi]",
+  track: "Network & Cybersecurity Engineering ",
+  focus: ["SOC & detection", "Cloud security"," DevSecOps", "GRC", "AI security", "Incident response"],
   currentlyBuilding: ["AzPathGuard", "KubeShield AI"],
-  currentlyLearning: "AI Security (TryHackMe)",
+  currentlyLearning: "AI Security"
   languages: ["Arabic (native)", "French (advanced)", "English (fluent)"],
   openTo: "End-of-studies internship in cybersecurity (from February 2027)"
 };
@@ -68,7 +70,6 @@ const engineer = {
 | ⚙️ **Incident response & SOAR** | Playbooks, automated response, IOC enrichment (TheHive, Shuffle, VirusTotal, MISP) |
 | ☁️ **Cloud & DevSecOps** | Azure, Terraform, security gates in CI/CD (GitHub Actions) |
 | 🤖 **AI security** | LLM/RAG applied to alert enrichment and prioritization; AI Security path in progress |
-| 📋 **GRC** | Risk management and security governance, with a focus on turning technical findings into risk-based decisions |
 | 🔎 **Audit & assessment** | IaC scanning (Checkov), vulnerability assessment (Nmap, OpenVAS) |
 
 <img src="https://img.shields.io/badge/-EXPERIENCE-EC4899?style=for-the-badge" />
@@ -77,6 +78,7 @@ const engineer = {
 |---|---|---|
 | **National Ports Agency (ANP)** · IT department | Cybersecurity Intern: designed and deployed a SOC/SOAR platform (Wazuh, Suricata, MITRE ATT&CK, VirusTotal, iptables) | Jul – Sep 2026 |
 | **CETIM Maroc Développement** · Casablanca | Intern: web platform with Business Intelligence integration | Apr – Jun 2025 |
+| **Club CRIS** | Head of Sponsoring & Corporate Relations: company partnerships for CTF and cybersecurity events | 2025 – 2026 |
 
 <img src="https://img.shields.io/badge/-PROJECTS-F59E0B?style=for-the-badge" />
 
@@ -95,12 +97,9 @@ correlation rules built from log and network traffic analysis.
 - 🎓 **Cisco**: Network Defense (Sep 2026)
 - 🎓 **Fortinet**: Introduction to the Threat Landscape 3.0 (Jul 2026)
 - 🎓 **Cisco**: Introduction to Cybersecurity (Jul 2026)
-- 🔄 **TryHackMe**: AI Security *(in progress)*
+
 
 <img src="https://img.shields.io/badge/-CONTACT-0EA5E9?style=for-the-badge" />
-
-Open to end-of-studies internship opportunities in **SOC, cloud security, AI security and GRC**.
-[LinkedIn](https://www.linkedin.com/in/[your-id]) · [your-email]
 
 ## 📫 Let's connect
 
